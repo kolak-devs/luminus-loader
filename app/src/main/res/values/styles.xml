@@ -1,0 +1,18 @@
+<resources>
+    <style name="AppTheme" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:includeFontPadding">true</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Luminus.MaterialAlertDialog</item>
+    </style>
+
+    <style name="ThemeOverlay.Luminus.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Luminus.MaterialAlertDialog</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.Luminus.MaterialAlertDialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+</resources>
